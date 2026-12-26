@@ -63,3 +63,7 @@ cargo fmt --check
 - [CLAUDE.md](CLAUDE.md): security rules, coding standards and the database schema
 
 Built with Tauri 2, Rust, React 19, TypeScript, Tailwind CSS 4 and SQLite.
+
+## License
+
+[MIT](LICENSE)
