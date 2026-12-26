@@ -446,6 +446,8 @@ Added only in the phase that uses them.
 
 `npm run tauri build` makes installers for the computer it runs on, in `src-tauri/target/release/bundle/`: a `.dmg` on macOS, an `.msi` and an `.exe` on Windows. The `.exe` installs for one user without administrator rights. The first Windows build downloads WiX and NSIS.
 
+The installers contain `LICENSE.txt` and `THIRD-PARTY-LICENSES.txt`. `scripts/licenses.mjs` writes the second one before each build, from the libraries in `Cargo.lock` and `node_modules`, and fails if one has no license text. Commit it when it changes. New native code inside a package, or a new kind of license, needs a look by hand.
+
 **Not ready for the public yet:**
 
 - **macOS:** the app is signed only for this computer (`signingIdentity: "-"`), so Gatekeeper blocks a downloaded copy. Sharing it needs an Apple Developer ID certificate and notarization. Until then, macOS also forgets the app's permissions with every new build.

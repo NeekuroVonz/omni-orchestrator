@@ -66,4 +66,4 @@ Built with Tauri 2, Rust, React 19, TypeScript, Tailwind CSS 4 and SQLite.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). The libraries in the app keep their own licenses, listed in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).

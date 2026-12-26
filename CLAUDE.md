@@ -44,6 +44,7 @@ Prerequisites: Node, Rust stable, and Xcode Command Line Tools (macOS) or MSVC B
 ```
 src/                     React UI
   ipc.ts                 The only file that calls invoke() or listen()
+scripts/licenses.mjs     Writes THIRD-PARTY-LICENSES.txt for the installers
 src-tauri/src/
   main.rs, lib.rs        Startup, plugin and state registration
   commands.rs            IPC boundary: validate, call a module, map the error
