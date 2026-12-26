@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>OmniOrchestrator records your microphone when you record a meeting or speak a request. The audio is turned into text on this Mac.</string>
+  <key>NSAudioCaptureUsageDescription</key>
+  <string>OmniOrchestrator records the sound of this Mac when you record a meeting, so that it hears the other participants. The audio is turned into text on this Mac.</string>
+</dict>
+</plist>

@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-white text-sm text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+  }
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-blue-600 dark:outline-blue-400;
+  }
+}
+
+@utility button {
+  @apply inline-flex min-h-8 cursor-pointer items-center justify-center gap-2 rounded-md border border-black/15 px-3 py-1 font-medium whitespace-nowrap transition-transform duration-150 hover:bg-black/5 active:scale-[0.98] disabled:cursor-default disabled:opacity-50 motion-reduce:transition-none dark:border-white/20 dark:hover:bg-white/10;
+}
+
+@utility button-primary {
+  @apply border-transparent bg-neutral-900 text-white hover:bg-neutral-700 dark:border-transparent dark:bg-neutral-100 dark:text-neutral-900 dark:hover:bg-neutral-300;
+}
+
+@utility muted {
+  @apply text-neutral-600 dark:text-neutral-400;
+}
+
+@utility progress {
+  @apply h-1.5 appearance-none overflow-hidden rounded-full bg-black/10 dark:bg-white/15;
+  &::-webkit-progress-bar {
+    @apply bg-transparent;
+  }
+  &::-webkit-progress-value {
+    @apply bg-blue-600 dark:bg-blue-400;
+  }
+}

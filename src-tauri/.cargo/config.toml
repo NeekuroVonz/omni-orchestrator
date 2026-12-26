@@ -1,0 +1,4 @@
+[env]
+# Build Whisper for any computer, not only for the processor of the one that builds it.
+GGML_NATIVE = "OFF"
+MACOSX_DEPLOYMENT_TARGET = "14.6"
