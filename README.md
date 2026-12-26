@@ -4,7 +4,11 @@ A desktop app for macOS and Windows that puts the AI agents already on your comp
 
 It runs on your computer. There is no account and no server of its own. The agents you enable still contact their own providers.
 
-> **Early version (0.1.0).** The installers are not signed yet, so macOS blocks a downloaded copy and Windows warns about it. For now, build it yourself.
+## Download
+
+Get the installer from the [latest release](https://github.com/NeekuroVonz/omni-orchestrator/releases/latest). It works on Windows and on Macs with Apple silicon.
+
+This is an early version and the app is not signed yet, so your system warns you the first time. The release page says how to continue.
 
 ## What it does
 

@@ -448,7 +448,9 @@ Added only in the phase that uses them.
 
 The installers contain `LICENSE.txt` and `THIRD-PARTY-LICENSES.txt`. `scripts/licenses.mjs` writes the second one before each build, from the libraries in `Cargo.lock` and `node_modules`, and fails if one has no license text. Commit it when it changes. New native code inside a package, or a new kind of license, needs a look by hand.
 
-**Not ready for the public yet:**
+**Releases.** To publish a version, set it in `tauri.conf.json`, `package.json` and `Cargo.toml`, commit, then push a tag with the same number, such as `v0.1.0`. `.github/workflows/release.yml` runs the tests, builds the installers for Apple silicon, Windows x64 and Windows ARM, starts the app from each one, and publishes them only if all of that works. The text of the release is in `.github/release-notes.md`.
+
+**Not signed yet:**
 
 - **macOS:** the app is signed only for this computer (`signingIdentity: "-"`), so Gatekeeper blocks a downloaded copy. Sharing it needs an Apple Developer ID certificate and notarization. Until then, macOS also forgets the app's permissions with every new build.
 - **Windows:** the installers are not signed, so SmartScreen warns about them.
